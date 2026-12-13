@@ -21,6 +21,11 @@
  <li><a href="https://dadosabertos.turismodeportugal.pt/">Turismo - Transparência</a></li>
 </ul>
 
+<h4>Arquivos da Web</h4>
+<ul>
+ <li><a href="https://arquivo.pt/">Arquivo.pt</a> — pesquisa e consulta de páginas e ficheiros preservados da Web portuguesa. O <a href="https://github.com/nativ3ai/H1DR4/blob/main/examples/expo98-arquivo-pt.md">guia ilustrado da H1DR4</a> demonstra como verificar o HTML, a imagem original e as datas de captura num exemplo da Expo ’98. Inclui a solução de um desafio da Bellingcat.</li>
+</ul>
+
 <h4>Transparência Internacional</h4>
 <ul><li><a href="https://transparencia.pt/">Transparência Internacional - Portugal</a></li></ul>
 
